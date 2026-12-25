@@ -91,7 +91,7 @@ Response:
 
 ### `GET /api/history`
 
-Returns the 10 most recent readings (name, sign and timestamps).
+Returns the 10 most recent readings (sign and time only; names are not exposed).
 
 ## Disclaimer
 
